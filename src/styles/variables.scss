@@ -1,0 +1,33 @@
+$--color-primary: #21A9AE; //element-ui主色
+$--color-primary-active: #DFF9F7; //element-ui主色
+$--color-primary-active-2: #DFF9F7; //element-ui主色
+$--card-primary-active: #59BFC2; // 卡片上的颜色，较主色有所不同
+
+$--text-highlight: #1D2129; // 高亮色
+$--text-level2: #3A3A3A;
+$--text-level3: #4E5969; // 正文色-深灰
+$--text-assist: #86909C; // 辅助色-灰色
+$--color-support: #C9CDD4; // 辅助色-灰色
+
+$sideBarWidth: 220px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+
+$font-title: 16px;
+$font-context: 14px;
+$font-support: 12px;
+
+$router-tab-header-height: 54px;
+$route-tab-content-height: calc(100vh - #{$router-tab-header-height} - 122px); // 124 = 60顶部栏 + 40内边距 + 20内边距 + 4的delta值
+
+/* 阴影 */
+$o-box-shadow1: 0px 1px 4px 0px rgba(0,0,0,0.10); // 应用于默认状态的卡片、导航栏、组件里局部投影等。
+$o-box-shadow2: 0px 8px 16px 0px rgba(0,0,0,0.10); // 应用于悬停状态的卡片等，是S1的激活态。
+$o-box-shadow3: 0px 12px 32px 0px rgba(0,0,0,0.10); // 应用于信息提示等投影。
+$o-box-shadow4: 0px 16px 48px 0px rgba(0,0,0,0.10); // 应用于模态弹窗投影。
+$o-box-shadow5: 1px 0px 12px 0px rgba(0,0,0,0.05); // 导航栏投影。
+
+:export {
+  sideBarWidth: $sideBarWidth;
+}

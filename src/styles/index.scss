@@ -1,0 +1,1087 @@
+@import './variables.scss';
+@import './mixin.scss';
+@import './transition.scss';
+@import './element-ui.scss';
+@import './sidebar.scss';
+@import './newdesign.scss';
+@import './jedi-recommend.scss';
+@import './jedi-ant.scss';
+// 引入字体配置
+@import './../assets/fonts/font.scss';
+
+// 设置全局字体
+body {
+  // font-family: 'Source Han Sans CN', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  // font-family:  "Arial",
+  // "PingFang SC",
+  // "Helvetica",
+  // "Microsoft YaHei",
+  // "Source Han Sans CN",
+  // sans-serif !important;
+}
+
+.hasBtn {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  transition: all 0.5s !important;
+  background-color: #fff !important;
+
+  &:hover {
+    transform: scale(1.2);
+  }
+}
+
+// 不需要缩放动画
+.hasBtn2 {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body {
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+
+
+#app {
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+.clearfix {
+  &:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: ' ';
+    clear: both;
+    height: 0;
+  }
+}
+
+// 共同样式
+* {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  // font-family: 'Source Han Sans CN', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-family:  "Arial",
+  "PingFang SC",
+  "Helvetica",
+  "Microsoft YaHei",
+  "Source Han Sans CN",
+  sans-serif !important;
+}
+
+ul,
+li,
+dl,
+dt,
+dd {
+  list-style: none;
+  margin: 0;
+}
+
+body {
+  word-wrap: break-word;
+  word-break: break-word;
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+}
+
+flex1 {
+  flex: 1;
+}
+
+textarea {
+  word-break: break-word !important;
+}
+
+.flex-direction {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center !important;
+}
+
+.space-between {
+  justify-content: space-between !important;
+}
+
+.justify-around {
+  justify-content: space-around !important;
+}
+
+.h-100 {
+  height: 100%;
+}
+
+.mt-1 {
+  margin-top: 4px;
+}
+
+.mt-3 {
+  margin-top: 12px;
+}
+
+.mt20 {
+  margin-top: 20px;
+}
+
+.mt50 {
+  margin-top: 50px;
+}
+
+.mb50 {
+  margin-bottom: 50px;
+}
+
+.ml-1 {
+  margin-left: 8px;
+}
+
+.ml-2 {
+  margin-left: 8px;
+}
+
+.ml-3 {
+  margin-left: 12px;
+}
+
+.ml-4 {
+  margin-left: 16px;
+}
+
+.ml-5 {
+  margin-left: 20px;
+}
+
+.ml40 {
+  margin-left: 40px;
+}
+
+.ml7 {
+  margin-left: 7px;
+}
+
+.ml50 {
+  margin-left: 50px;
+}
+
+.ml80 {
+  margin-left: 80px;
+}
+
+.mr25 {
+  margin-right: 25px;
+}
+
+.mx-2 {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.mb-2 {
+  margin-bottom: 8px;
+}
+
+.mb5 {
+  margin-bottom: 5px;
+}
+
+.mt-2 {
+  margin-top: 8px;
+}
+
+.mb-3 {
+  margin-bottom: 12px;
+}
+
+.mx-1 {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+.p-4 {
+  padding: 16px;
+}
+
+.pd-4 {
+  padding: 16px;
+}
+
+.pt-4 {
+  padding-top: 16px;
+}
+
+.pt-3 {
+  padding-top: 12px;
+}
+
+.px-4 {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.px20 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.mb-4 {
+  margin-bottom: 16px;
+}
+
+.mb20 {
+  margin-bottom: 20px;
+}
+
+.mb30 {
+  margin-bottom: 30px;
+}
+
+.pb-2 {
+  padding-bottom: 8px;
+}
+
+.my-0 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.my-2 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.my-4 {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.pd-4 {
+  padding: 16px;
+}
+
+.pt-4 {
+  padding-top: 16px;
+}
+
+.px-4 {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.pb-2 {
+  padding-bottom: 8px;
+}
+
+.my-2 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.mt-4 {
+  margin-top: 16px;
+}
+
+.mt-6 {
+  margin-top: 24px;
+}
+
+.mt10 {
+  margin-top: 10px;
+}
+
+.mt12 {
+  margin-top: 12px;
+}
+
+.mt14 {
+  margin-top: 14px;
+}
+
+.mt6 {
+  margin-top: 6px;
+}
+
+.mt15 {
+  margin-top: 15px;
+}
+
+.mx-4 {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.clear {
+  clear: both;
+}
+
+.text-cut2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.rel {
+  position: relative;
+}
+
+.abs {
+  position: absolute;
+}
+
+.fl {
+  float: left;
+}
+
+.fr {
+  float: right;
+}
+
+.clear {
+  clear: both;
+}
+
+.onStarColor {
+  color: #ffbe5a;
+}
+
+.offStarColor {
+  color: #ddd;
+}
+
+// h1,
+// h2,
+// h3,
+// h4,
+// h5,
+// h6,
+// .h1,
+// .h2,
+// .h3,
+// .h4,
+// .h5,
+// .h6 {
+//   font-family: 'Charlie Display', sans-serif;
+// }
+
+/* ==================
+          布局
+ ==================== */
+
+.block {
+  display: block;
+}
+
+/*  -- flex弹性布局 -- */
+
+.flex {
+  display: flex !important;
+}
+
+.basis-xs {
+  flex-basis: 20%;
+}
+
+.basis-sm {
+  flex-basis: 40%;
+}
+
+.basis-df {
+  flex-basis: 50%;
+}
+
+.basis-lg {
+  flex-basis: 60%;
+}
+
+.basis-xl {
+  flex-basis: 80%;
+}
+
+.flex-sub {
+  flex: 1;
+}
+
+.flex-twice {
+  flex: 2;
+}
+
+.flex-treble {
+  flex: 3;
+}
+
+.flex-direction {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.align-stretch {
+  align-items: stretch;
+}
+
+.self-start {
+  align-self: flex-start;
+}
+
+.self-center {
+  align-self: flex-center;
+}
+
+.self-end {
+  align-self: flex-end;
+}
+
+.self-stretch {
+  align-self: stretch;
+}
+
+.align-stretch {
+  align-items: stretch;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.alconent-sb {
+  align-content: space-between;
+}
+
+/*英文大小写*/
+.text-Abc {
+  text-transform: Capitalize;
+}
+
+.text-ABC {
+  text-transform: Uppercase;
+}
+
+.text-abc {
+  text-transform: Lowercase;
+}
+
+.text-price::before {
+  content: '¥';
+  font-size: 80%;
+  margin-right: 4upx;
+}
+
+.text-cut {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.bg-white {
+  background-color: #fff;
+}
+
+.text-black {
+  color: #333;
+}
+
+.text-gray {
+  color: #666;
+}
+
+.text-grays {
+  color: #999;
+}
+
+.text-break {
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+.text-small {
+  font-weight: 400;
+}
+
+.fw500 {
+  font-weight: 500;
+}
+
+.fw350 {
+  font-weight: 350;
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+/*文本对齐*/
+.text-center {
+  text-align: center;
+}
+
+.text-content {
+  line-height: 1.6;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.white-bg {
+  background: #ffffff;
+}
+
+// 鼠标指针
+.cursor-poi {
+  cursor: pointer;
+}
+
+.yellowText {
+  color: #ffbe5a;
+}
+
+.mr-1 {
+  margin-right: 4px;
+}
+
+.mr-2 {
+  margin-right: 8px;
+}
+
+.mr-4 {
+  margin-right: 16px;
+}
+
+.mr-20 {
+  margin-right: 25px;
+}
+
+.mr-30 {
+  margin-right: 30px;
+}
+
+.mr-6 {
+  margin-right: 6px;
+}
+
+.mr-60 {
+  margin-right: 60px;
+}
+
+.mr-80 {
+  margin-right: 80px;
+}
+
+.mt-5 {
+  margin-top: 20px;
+}
+
+.mt30 {
+  margin-top: 30px;
+}
+
+.mt24 {
+  margin-top: 24px;
+}
+
+.pt-2 {
+  padding-top: 8px;
+}
+
+/* -- 实线 -- */
+.solid,
+.solid-top,
+.solid-right,
+.solid-bottom,
+.solid-left {
+  position: relative;
+}
+
+.solid::after,
+.solid-top::after,
+.solid-right::after,
+.solid-bottom::after,
+.solid-left::after {
+  content: ' ';
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: inherit;
+  // transform: scale(0.5);
+  // transform-origin: 0 0;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.solid::after {
+  border: 1px solid #dcdfe6;
+}
+
+.solid-top::after {
+  border-top: 1px solid #dcdfe6;
+}
+
+.solid-right::after {
+  border-right: 1px solid #dcdfe6;
+}
+
+.solid-bottom::after {
+  border-bottom: 1px solid #dcdfe6;
+}
+
+.solid-left::after {
+  border-left: 1px solid #dcdfe6;
+}
+
+// 美化滚动条
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  width: 6px;
+  background: rgba(#101f1c, 0.1);
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(144, 147, 153, 0.5);
+  background-clip: padding-box;
+  min-height: 28px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  border-radius: 16px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(144, 147, 153, 0.3);
+}
+
+.dfc {
+  display: flex;
+  align-items: column;
+  justify-content: center;
+}
+
+.psjBtn {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: 1px solid #11aeb3;
+  color: #11aeb3;
+  border-radius: 4px 4px 4px 4px;
+}
+
+.df {
+  display: flex;
+}
+
+.fdr {
+  flex-direction: row;
+}
+
+.fdc {
+  flex-direction: column;
+}
+
+.ja {
+  justify-content: space-around;
+}
+
+.jb {
+  justify-content: space-between;
+}
+
+.jc {
+  justify-content: center;
+}
+
+.je {
+  justify-content: space-evenly;
+}
+
+.cp {
+  cursor: pointer;
+}
+
+.aend {
+  align-items: flex-end;
+}
+
+.ac {
+  align-items: center;
+}
+
+.ae {
+  align-items: end;
+}
+
+.pl40 {
+  padding-left: 40px;
+}
+
+.pl20 {
+  padding-left: 20px;
+}
+
+.pl15 {
+  padding-left: 15px;
+}
+
+.pr30 {
+  padding-right: 40px;
+}
+
+.pt100 {
+  padding-top: 100px;
+}
+
+.mt17 {
+  margin-top: 17px;
+}
+
+.mt100 {
+  margin-top: 100px;
+}
+
+.slh {
+  overflow: hidden; //溢出隐藏
+  white-space: nowrap; // 强制一行显示
+  text-overflow: ellipsis; // 显示。。。省略号
+}
+
+.userSelect {
+  user-select: none;
+}
+
+.fs12 {
+  font-size: 12px;
+}
+
+.fs13 {
+  font-size: 13px;
+}
+
+.fs14 {
+  font-size: 14px;
+}
+
+.fs15 {
+  font-size: 15px;
+}
+
+.fs16 {
+  font-size: 16px;
+}
+
+.fs17 {
+  font-size: 17px;
+}
+
+.fs18 {
+  font-size: 18px;
+}
+
+.btfs12 .el-button {
+  font-size: 12px;
+}
+
+.btfs13 .el-button {
+  font-size: 13px;
+}
+
+.btfs14 .el-button {
+  font-size: 14px;
+}
+
+.btfs15 .el-button {
+  font-size: 15px;
+}
+
+.btfs16 .el-button {
+  font-size: 16px;
+}
+
+.btfs17 .el-button {
+  font-size: 17px;
+}
+
+.btfs18 .el-button {
+  font-size: 18px;
+}
+
+.m-r15 {
+  margin-right: 15px;
+}
+
+.state-label {
+  font-weight: 400;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.state-rad {
+  border: 1px solid #F53F3F;
+  color: #F53F3F;
+  background: #FFEBEB;
+}
+
+.state-greend {
+  background: #F2FBF4;
+  border: 1px solid #00B42A;
+  color: #00B42A;
+}
+
+.state-yellow {
+  border: 1px solid #faad14;
+  color: #faad14;
+  background: #fffbe8;
+}
+
+.state-blue {
+  border: 1px solid #165dff;
+  background: #e8f3ff;
+  color: #165dff;
+}
+
+.state-grey {
+  border: 1px solid #c9cdd4;
+  background: #f7f8fa;
+  color: #4e5969;
+}
+
+.btnStyle {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: 1px solid #11aeb3;
+  color: #11aeb3;
+  border-radius: 4px 4px 4px 4px;
+}
+
+.cancelBtnStyle {
+  padding: 8px 16px;
+  font-size: 14px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  /* 描边色/描边浅色 */
+  border: 1px solid #D8D8D8;
+  color: #86909C;
+  border-radius: 4px 4px 4px 4px;
+
+}
+
+.yuandian {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #86909c;
+  margin-right: 10px;
+}
+
+.yuandian4 {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #86909c;
+  margin-right: 10px;
+}
+
+.col969 {
+  color: #4E5969;
+}
+
+.col09 {
+  color: #86909c;
+}
+
+.col129 {
+  color: #1D2129;
+}
+
+.skewTagWrap {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.m-l15 {
+  margin-left: 25px;
+}
+
+.m-r25 {
+  margin-right: 25px;
+}
+
+.m-r20 {
+  margin-right: 20px;
+}
+
+.m-r10 {
+  margin-right: 10px;
+}
+
+.ml20-mr20 {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.m-l8 {
+  margin-left: 8px;
+}
+
+.prompt {
+  width: 100%;
+  height: 38px;
+  border-radius: 4px;
+  background: #FFFCE8;
+  color: #FAAD14;
+  font-size: 14px;
+  padding: 0px 24px;
+  box-sizing: border-box;
+  border: 1px solid #FAAD14;
+  line-height: 38px;
+  margin-bottom: 14px;
+}
+
+.warningIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .el-icon-warning {
+    color: #faad14;
+    font-size: 26px;
+    margin-right: 6px;
+  }
+}
+
+
+input[aria-hidden="true"] {
+  display: none !important;
+}
+
+.el-radio:focus:not(.is-focus):not(:active):not(.is-disabled) .el-radio__inner {
+  box-shadow: none !important;
+}
+
+// 生成margin工具类
+@for $i from 1 through 80 {
+  ._mt-#{$i} {
+    margin-top: #{$i * 4}px;
+  }
+
+  ._mr-#{$i} {
+    margin-right: #{$i * 4}px;
+  }
+
+  ._mb-#{$i} {
+    margin-bottom: #{$i * 4}px;
+  }
+
+  ._ml-#{$i} {
+    margin-left: #{$i * 4}px;
+  }
+}

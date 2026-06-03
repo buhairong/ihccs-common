@@ -1,0 +1,112 @@
+.ant-steps {
+  margin: 0 auto;
+
+  .ant-steps-icon {
+    i {
+      vertical-align: -0.125em;
+    }
+  }
+
+  .ant-steps-item-process {
+    .ant-steps-item-icon {
+      background: #21a9ae;
+    }
+
+    .ant-steps-icon {
+      color: #fff;
+    }
+  }
+
+  .ant-steps-item-finish>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title::after {
+    background-color: #21a9ae;
+  }
+
+  .ant-steps-item-finish>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title,
+  .ant-steps-item-finish>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-description,
+  .ant-steps-item-finish .ant-steps-item-icon>.ant-steps-icon,
+  .ant-steps-item-process>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title,
+  .ant-steps-item-process>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-description {
+    color: #21a9ae;
+  }
+
+  .ant-steps-item-finish .ant-steps-item-icon {
+    background-color: #fff;
+    border-color: #21a9ae;
+  }
+
+  .ant-steps-item-wait>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title,
+  .ant-steps-item-wait .ant-steps-item-icon>.ant-steps-icon {
+    color: #1d2129;
+  }
+}
+
+.ant-tabs {
+  overflow: visible;
+
+  .ant-tabs-bar {
+    margin-bottom: 16px;
+
+    .ant-tabs-nav {
+      .ant-tabs-tab {
+        color: #86909c;
+        font-size: 16px;
+        padding: 12px 0;
+        margin: 0 40px 0 0;
+
+        &:hover {
+          color: $--color-primary;
+        }
+      }
+
+      .ant-tabs-tab-active {
+        color: #21a9ae;
+      }
+
+      .ant-tabs-ink-bar {
+        background-color: $--color-primary;
+        height: 3px;
+      }
+    }
+  }
+
+  &.inDrawer {
+    .ant-tabs-bar {
+      padding: 0 24px;
+
+      .ant-tabs-nav {
+        .ant-tabs-tab {
+          padding: 16px 0;
+        }
+      }
+    }
+  }
+
+  &.containerScroll {
+    height: 100%;
+
+    .ant-tabs-content {
+      height: calc(100% - 63px);
+    }
+
+    .ant-tabs-content {
+      &:has(.scroll_del_x_m18.ant-tabs-tabpane-active) {
+        margin-right: -18px;
+        width: calc(100% + 18px);
+      }
+    }
+
+    &.inDrawer {
+      .ant-tabs-content {
+        height: calc(100% - 71px);
+      }
+    }
+  }
+}
+
+.ant-timeline {
+  .ant-timeline-item {
+    .ant-timeline-item-head {
+      border-width: 3px;
+    }
+  }
+}
